@@ -17,7 +17,6 @@ def create_hero(name, money, inventory):
      return x
 #create new instance
 Athena = Hero("Athena", 500, ["child", "child2"])
-Athena.buy("another Child")
+Athena.buy("another 5 Child")
 Leo = ("Leo", 0, ["Sword"])
-
 print(Athena.inventory)
